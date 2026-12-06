@@ -2,7 +2,7 @@
  "site": "外设水库",
  "site_key": "waishui-shuiku",
  "schema_version": 1,
- "generated_at": "2026-12-05T11:32:29Z",
+ "generated_at": "2026-12-06T00:39:34Z",
  "brands": {
   "total": 231,
   "verified": 128,
@@ -25,9 +25,9 @@
    "official": 152
   }
  },
- "last_sync": "2026-12-05",
+ "last_sync": "2026-12-06",
  "pipeline": {
-  "ran_at": "2026-12-05T11:32:29Z",
+  "ran_at": "2026-12-06T00:39:34Z",
   "products_total": 22844,
   "products_added": 0,
   "products_enriched": 0,
