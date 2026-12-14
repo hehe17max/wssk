@@ -637461,6 +637461,118 @@
    "discovered_at": "2026-12-13",
    "status": "published",
    "name_zh": "马兰士 world of marantz which avr is right for you"
+  },
+  {
+   "id": "alienware-hht-rzv16klm",
+   "brand": "alienware",
+   "name": "HHt rZV16KlM",
+   "category": "unclassified",
+   "subtype": "未分类",
+   "tags": [],
+   "specs": {},
+   "description": "",
+   "release": null,
+   "price_cny": null,
+   "image": null,
+   "extra": {},
+   "links": {
+    "official": "https://alienware.com/HLdV0_VpRYXmxTHIQRS80xCH/S7affmk8aXkmVL/YyZNWVcPAQ/HHt/rZV16KlM",
+    "reviews": []
+   },
+   "verification": {
+    "brand_status": "待核验",
+    "data_status": "unverified",
+    "confidence": null,
+    "last_checked": null,
+    "notes": "自动发现（homepage），待核验"
+   },
+   "discovered_at": "2026-12-13",
+   "status": "published",
+   "name_zh": "外星人 HHt rZV16KlM"
+  },
+  {
+   "id": "alienware-wj47wvcpaq-u29",
+   "brand": "alienware",
+   "name": "Wj47WVcPAQ U29",
+   "category": "unclassified",
+   "subtype": "未分类",
+   "tags": [],
+   "specs": {},
+   "description": "",
+   "release": null,
+   "price_cny": null,
+   "image": null,
+   "extra": {},
+   "links": {
+    "official": "https://alienware.com/HLdV0_VpRYXmxTHIQRS80xCH/t6/Wj47WVcPAQ/U29/pNn1sThRY",
+    "reviews": []
+   },
+   "verification": {
+    "brand_status": "待核验",
+    "data_status": "unverified",
+    "confidence": null,
+    "last_checked": null,
+    "notes": "自动发现（homepage），待核验"
+   },
+   "discovered_at": "2026-12-13",
+   "status": "published",
+   "name_zh": "外星人 Wj47WVcPAQ U29"
+  },
+  {
+   "id": "nintendo-nssr-bundle-nssrb-thumbnail",
+   "brand": "nintendo",
+   "name": "NSSR Bundle NSSRB thumbnail",
+   "category": "unclassified",
+   "subtype": "未分类",
+   "tags": [],
+   "specs": {},
+   "description": "",
+   "release": null,
+   "price_cny": null,
+   "image": null,
+   "extra": {},
+   "links": {
+    "official": "https://assets.nintendo.com/image/upload/q_auto/f_auto/c_fill,h_56,w_56/dpr_2.0/Nintendo%20Direct/Rjfjv9m8OTpi/NSSR_Bundle/NSSRB_thumbnail",
+    "reviews": []
+   },
+   "verification": {
+    "brand_status": "待核验",
+    "data_status": "unverified",
+    "confidence": null,
+    "last_checked": null,
+    "notes": "自动发现（homepage），待核验"
+   },
+   "discovered_at": "2026-12-13",
+   "status": "published",
+   "name_zh": "任天堂 NSSR 套装 NSSRB thumbnail"
+  },
+  {
+   "id": "teac-c-teac-season-promotion-2026",
+   "brand": "teac",
+   "name": "c teac season promotion 2026",
+   "category": "unclassified",
+   "subtype": "未分类",
+   "tags": [],
+   "specs": {},
+   "description": "",
+   "release": null,
+   "price_cny": null,
+   "image": null,
+   "extra": {},
+   "links": {
+    "official": "https://eu.teac-audio.com/de-AT/brands/teac/season-promotion/c/teac_season_promotion_2026",
+    "reviews": []
+   },
+   "verification": {
+    "brand_status": "待核验",
+    "data_status": "unverified",
+    "confidence": null,
+    "last_checked": null,
+    "notes": "自动发现（sitemap），待核验"
+   },
+   "discovered_at": "2026-12-13",
+   "status": "published",
+   "name_zh": "TEAC c teac season promotion 2026款"
   }
  ]
 }
