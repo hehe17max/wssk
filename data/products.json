@@ -641540,6 +641540,34 @@
    "discovered_at": "2026-12-19",
    "status": "published",
    "name_zh": "任天堂 轴 2 welcome center"
+  },
+  {
+   "id": "lamzu-lamzu-atlantis-mini-v2",
+   "brand": "lamzu",
+   "name": "lamzu atlantis mini v2",
+   "category": "mouse",
+   "subtype": "电竞",
+   "tags": [],
+   "specs": {},
+   "description": "",
+   "release": null,
+   "price_cny": null,
+   "image": null,
+   "extra": {},
+   "links": {
+    "official": "https://lamzu.com/products/lamzu-atlantis-mini-v2",
+    "reviews": []
+   },
+   "verification": {
+    "brand_status": "待核验",
+    "data_status": "unverified",
+    "confidence": null,
+    "last_checked": null,
+    "notes": "自动发现（homepage），待核验"
+   },
+   "discovered_at": "2026-12-19",
+   "status": "published",
+   "name_zh": "兰族 atlantis 迷你 V2"
   }
  ]
 }
