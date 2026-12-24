@@ -2,33 +2,33 @@
  "site": "外设水库",
  "site_key": "waishui-shuiku",
  "schema_version": 1,
- "generated_at": "2026-12-23T16:45:14Z",
+ "generated_at": "2026-12-24T10:10:59Z",
  "brands": {
   "total": 231,
   "verified": 128,
   "pending": 103
  },
  "products": {
-  "total": 23338,
+  "total": 23371,
   "by_category": {
-   "unclassified": 13870,
-   "音响": 2187,
-   "键盘": 2024,
-   "耳机": 2000,
-   "手柄": 1841,
-   "鼠标": 768,
-   "鼠标垫": 648
+   "unclassified": 13887,
+   "音响": 2190,
+   "键盘": 2027,
+   "耳机": 2003,
+   "手柄": 1842,
+   "鼠标": 770,
+   "鼠标垫": 652
   },
   "by_status": {
-   "unverified": 23160,
+   "unverified": 23184,
    "seed": 4,
-   "official": 174
+   "official": 183
   }
  },
- "last_sync": "2026-12-23",
+ "last_sync": "2026-12-24",
  "pipeline": {
-  "ran_at": "2026-12-23T16:45:14Z",
-  "products_total": 23338,
+  "ran_at": "2026-12-24T10:10:59Z",
+  "products_total": 23371,
   "products_added": 0,
   "products_enriched": 0,
   "hint_backfilled": 0,
