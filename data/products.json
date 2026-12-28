@@ -651378,6 +651378,34 @@
    "discovered_at": "2026-12-26",
    "status": "published",
    "name_zh": "LG 2gAIAQMBAT8A9THxUvYx52trbCl6mMeFjb4TGMbWRkZfEYxjhSlwvYxjG2kpS4XsYxxtJSXxmMcr5DGOV8hjHhd 9k="
+  },
+  {
+   "id": "dareu-ae5",
+   "brand": "dareu",
+   "name": "ae5",
+   "category": "unclassified",
+   "subtype": "未分类",
+   "tags": [],
+   "specs": {},
+   "description": "",
+   "release": null,
+   "price_cny": null,
+   "image": null,
+   "extra": {},
+   "links": {
+    "official": "https://dareu.com/products/ae5/",
+    "reviews": []
+   },
+   "verification": {
+    "brand_status": "待核验",
+    "data_status": "unverified",
+    "confidence": null,
+    "last_checked": null,
+    "notes": "自动发现（sitemap），待核验"
+   },
+   "discovered_at": "2026-12-27",
+   "status": "published",
+   "name_zh": "达尔优 ae5"
   }
  ]
 }
