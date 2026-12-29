@@ -651604,6 +651604,174 @@
    "discovered_at": "2026-12-28",
    "status": "published",
    "name_zh": "曜越 Tt CAPO X Space Sand Dual System Chassis"
+  },
+  {
+   "id": "alienware-s1nzwa4-7zce",
+   "brand": "alienware",
+   "name": "S1NzWA4 7ZCE",
+   "category": "unclassified",
+   "subtype": "未分类",
+   "tags": [],
+   "specs": {},
+   "description": "",
+   "release": null,
+   "price_cny": null,
+   "image": null,
+   "extra": {},
+   "links": {
+    "official": "https://alienware.com/zD33aC/lIG/-K_/6FR1-23U/EViffSNfYOGXfQXE/MWFhNw/S1NzWA4/7ZCE",
+    "reviews": []
+   },
+   "verification": {
+    "brand_status": "待核验",
+    "data_status": "unverified",
+    "confidence": null,
+    "last_checked": null,
+    "notes": "自动发现（homepage），待核验"
+   },
+   "discovered_at": "2026-12-28",
+   "status": "published",
+   "name_zh": "外星人 S1NzWA4 7ZCE"
+  },
+  {
+   "id": "alienware-egapbal-hn0hx",
+   "brand": "alienware",
+   "name": "EGAPbAl hN0hX",
+   "category": "unclassified",
+   "subtype": "未分类",
+   "tags": [],
+   "specs": {},
+   "description": "",
+   "release": null,
+   "price_cny": null,
+   "image": null,
+   "extra": {},
+   "links": {
+    "official": "https://alienware.com/zD33aC/lIG/-K_/6FR1-23U/hNif/KyxTNw/EGAPbAl/hN0hX",
+    "reviews": []
+   },
+   "verification": {
+    "brand_status": "待核验",
+    "data_status": "unverified",
+    "confidence": null,
+    "last_checked": null,
+    "notes": "自动发现（homepage），待核验"
+   },
+   "discovered_at": "2026-12-28",
+   "status": "published",
+   "name_zh": "外星人 EGAPbAl hN0hX"
+  },
+  {
+   "id": "klipsch-rp-8203f-horn-loaded-two-way-floorstanding-speaker",
+   "brand": "klipsch",
+   "name": "rp 8203f horn loaded two way floorstanding speaker",
+   "category": "speaker",
+   "subtype": "HiFi",
+   "tags": [],
+   "specs": {},
+   "description": "",
+   "release": null,
+   "price_cny": null,
+   "image": null,
+   "extra": {},
+   "links": {
+    "official": "https://klipsch.com/products/rp-8203f-horn-loaded-two-way-floorstanding-speaker/",
+    "reviews": []
+   },
+   "verification": {
+    "brand_status": "待核验",
+    "data_status": "unverified",
+    "confidence": null,
+    "last_checked": null,
+    "notes": "自动发现（homepage），待核验"
+   },
+   "discovered_at": "2026-12-28",
+   "status": "published",
+   "name_zh": "杰士 rp 8203f horn loaded two way 落地音箱"
+  },
+  {
+   "id": "klipsch-rp-6103m-horn-loaded-two-way-monitor",
+   "brand": "klipsch",
+   "name": "rp 6103m horn loaded two way monitor",
+   "category": "unclassified",
+   "subtype": "未分类",
+   "tags": [],
+   "specs": {},
+   "description": "",
+   "release": null,
+   "price_cny": null,
+   "image": null,
+   "extra": {},
+   "links": {
+    "official": "https://klipsch.com/products/rp-6103m-horn-loaded-two-way-monitor/",
+    "reviews": []
+   },
+   "verification": {
+    "brand_status": "待核验",
+    "data_status": "unverified",
+    "confidence": null,
+    "last_checked": null,
+    "notes": "自动发现（homepage），待核验"
+   },
+   "discovered_at": "2026-12-28",
+   "status": "published",
+   "name_zh": "杰士 rp 6103m horn loaded two way monitor"
+  },
+  {
+   "id": "klipsch-rp-5403c-horn-loaded-two-way-center-speaker",
+   "brand": "klipsch",
+   "name": "rp 5403c horn loaded two way center speaker",
+   "category": "speaker",
+   "subtype": "未分类",
+   "tags": [],
+   "specs": {},
+   "description": "",
+   "release": null,
+   "price_cny": null,
+   "image": null,
+   "extra": {},
+   "links": {
+    "official": "https://klipsch.com/products/rp-5403c-horn-loaded-two-way-center-speaker/",
+    "reviews": []
+   },
+   "verification": {
+    "brand_status": "待核验",
+    "data_status": "unverified",
+    "confidence": null,
+    "last_checked": null,
+    "notes": "自动发现（homepage），待核验"
+   },
+   "discovered_at": "2026-12-28",
+   "status": "published",
+   "name_zh": "杰士 rp 5403c horn loaded two way center 音箱"
+  },
+  {
+   "id": "klipsch-rp-5203s-horn-loaded-surround-speaker",
+   "brand": "klipsch",
+   "name": "rp 5203s horn loaded surround speaker",
+   "category": "speaker",
+   "subtype": "未分类",
+   "tags": [],
+   "specs": {},
+   "description": "",
+   "release": null,
+   "price_cny": null,
+   "image": null,
+   "extra": {},
+   "links": {
+    "official": "https://klipsch.com/products/rp-5203s-horn-loaded-surround-speaker/",
+    "reviews": []
+   },
+   "verification": {
+    "brand_status": "待核验",
+    "data_status": "unverified",
+    "confidence": null,
+    "last_checked": null,
+    "notes": "自动发现（homepage），待核验"
+   },
+   "discovered_at": "2026-12-28",
+   "status": "published",
+   "name_zh": "杰士 rp 5203s horn loaded 环绕音箱"
   }
  ]
 }
