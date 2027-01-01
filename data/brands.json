@@ -744,14 +744,11 @@
    "curated": true,
    "verified": false,
    "verified_at": null,
-   "status": "待人工确认",
+   "status": "核验失败",
    "evidence": {
     "checked_at": "2027-01-01",
     "url": "https://blackcanyon.com",
-    "http_status": 200,
-    "title": "",
-    "site_name": "",
-    "matched_terms": []
+    "http_status": null
    }
   },
   {

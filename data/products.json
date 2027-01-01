@@ -653858,6 +653858,62 @@
    "status": "published",
    "name_zh": "嘿喽 Aura",
    "description_zh": "<ul>\n<li>Refined 金属 Design</li>\n<li>Vivid AMOLED Display</li>\n<li>内置 5-Satellite GPS&nbsp;<br></li>\n<li>Personalized Wellness Tracking</li>\n<li>100+ Sports 模式<br></li>\n<li>Smart 通知s &amp; Quick Replies</li>\n</ul>"
+  },
+  {
+   "id": "alienware-hbfke-v1au08b",
+   "brand": "alienware",
+   "name": "HBFkE V1aU08B",
+   "category": "unclassified",
+   "subtype": "未分类",
+   "tags": [],
+   "specs": {},
+   "description": "",
+   "release": null,
+   "price_cny": null,
+   "image": null,
+   "extra": {},
+   "links": {
+    "official": "https://alienware.com/KMTjbxEQH7c_QmO0fIX7CbDmThI/EiYOQbfz3JLp4kruOu/bUMeQCQ/HBFkE/V1aU08B",
+    "reviews": []
+   },
+   "verification": {
+    "brand_status": "待核验",
+    "data_status": "unverified",
+    "confidence": null,
+    "last_checked": null,
+    "notes": "自动发现（homepage），待核验"
+   },
+   "discovered_at": "2027-01-01",
+   "status": "published",
+   "name_zh": "外星人 HBFkE V1aU08B"
+  },
+  {
+   "id": "alienware-igkak-hkbxjjy",
+   "brand": "alienware",
+   "name": "IGkAK HkbXjJY",
+   "category": "unclassified",
+   "subtype": "未分类",
+   "tags": [],
+   "specs": {},
+   "description": "",
+   "release": null,
+   "price_cny": null,
+   "image": null,
+   "extra": {},
+   "links": {
+    "official": "https://alienware.com/KMTjbxEQH7c_QmO0fIX7CbDmThI/StYOt1/BnwTQCQ/IGkAK/HkbXjJY",
+    "reviews": []
+   },
+   "verification": {
+    "brand_status": "待核验",
+    "data_status": "unverified",
+    "confidence": null,
+    "last_checked": null,
+    "notes": "自动发现（homepage），待核验"
+   },
+   "discovered_at": "2027-01-01",
+   "status": "published",
+   "name_zh": "外星人 IGkAK HkbXjJY"
   }
  ]
 }
